@@ -1,0 +1,19 @@
+(rmail
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority low
+   category CATEGORY
+   dump nil
+   description "An obsolete Emacs mailer."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (rmail-kill rmail-xemacs rmail rmailsort)
+   requires (REQUIRES)
+   type regular
+))
